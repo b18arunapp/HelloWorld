@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Abbytes Solutions — IT Development & Services</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Abbytes Solutions</div>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>We build reliable software and IT solutions</h1>
+      <p>Custom development, cloud engineering, and managed IT services to help your business scale securely.</p>
+      <a class="btn" href="#contact">Get a Free Consultation</a>
+    </div>
+  </section>
+
+  <section id="services" class="services container">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Custom Software</h3>
+        <p>Web and mobile applications tailored to your business goals.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud & DevOps</h3>
+        <p>Cloud migration, CI/CD, and automation for faster delivery.</p>
+      </div>
+      <div class="card">
+        <h3>IT Support</h3>
+        <p>Managed services, monitoring, and helpdesk to keep systems healthy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <h2>About Abbytes Solutions</h2>
+    <p>We are a team of experienced engineers and IT professionals focused on delivering scalable, secure, and maintainable solutions that align with your business outcomes.</p>
+  </section>
+
+  <section id="contact" class="contact container">
+    <h2>Contact Us</h2>
+    <p>Ready to start? Send us a message or request a quote.</p>
+    <form class="contact-form" action="#" onsubmit="alert('Thank you — we will contact you!'); return false;">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="message" placeholder="How can we help?" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Abbytes Solutions — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function(){
+      document.querySelector('.nav-list').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

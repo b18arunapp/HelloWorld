@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Services — Abbytes Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><a href="index.html">Abbytes Solutions</a></div>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Our Services</h1>
+    <section class="cards">
+      <div class="card">
+        <h3>Custom Software</h3>
+        <p>Design and build web and mobile apps tailored to your workflows.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud & DevOps</h3>
+        <p>Cloud strategy, migrations, and CI/CD pipelines to increase velocity.</p>
+      </div>
+      <div class="card">
+        <h3>Managed IT</h3>
+        <p>24/7 monitoring, helpdesk, and maintenance to keep systems healthy.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Abbytes Solutions</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function(){
+      document.querySelector('.nav-list').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
